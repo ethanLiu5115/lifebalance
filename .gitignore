@@ -33,3 +33,20 @@ coverage
 
 # Misc
 .cache/
+
+# ========== LifeBalance 临时文件 ==========
+
+# 临时输出文件（Agent执行输出、调试输出等）
+*_OUTPUT.md
+
+# 开发上下文管理文档（临时）
+CONTEXT_*.md
+
+# 文档整理任务文件
+DOCS_*.md
+
+# Sprint 临时验证文档
+SPRINT*_VERIFICATION.md
+
+# 重复的临时报告文件（已在对应分类目录中有正式版本）
+docs/other/SLEEP_LOGIC_REFACTOR_REPORT.md
